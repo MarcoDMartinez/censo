@@ -45,29 +45,37 @@ public class registro {
                 System.out.println("M = Mujer");
                 sexo = scanner.next().charAt(0);
 
-                if (sexo == 'h' || sexo == 'm'){
+                switch (sexo) {
+                    case 'H':
 
-                    if (edad > EDADMINIMA && edad <= 15) {
+                    if (edad > EDADMINIMA && edad <= 15){
 
-                        if (sexo == 'h'){
+                        System.out.println("Eres un niño");
 
-                            System.out.println("Eres un niño.");
-                            nino++;
+                    } else {
+                        if (edad > EDADMINIMA && edad <= 21) {
 
-                        } else {
-
-                            System.out.println("Eres uan niña.");
-                            nina++;
+                            System.out.println("Eres un joven Hombre.");
                             
                         }
-                        
                     }
+                        
+                        break;
 
+                    case 'M':
+                
+                    default:
+
+                    System.out.println("Genero no valido, intente de nuevo.");
+
+                        break;
                 }
                     
                     break;
 
                 case 'n':
+
+                System.out.println("Reporte Final:  ");
                 
                     break;
 
