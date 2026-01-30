@@ -29,6 +29,7 @@ public class registro {
         while (opcion !='n') {
 
             System.out.println("--- CENSO DE PERSONAS EN EL PARQUE ---");
+            System.out.println("-- LEA CON ATENCIÓN LAS INDICACIONES --");
             System.out.println(" ");
             System.out.println("Escriba 's' para registrar a alguien nuevo.");
             System.out.println("Escriba 'n' para salir del programa");
