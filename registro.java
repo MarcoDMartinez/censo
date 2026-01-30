@@ -167,6 +167,8 @@ public class registro {
                     break;
 
                 default:
+
+                System.out.println("Opción invalida, intente de nuevo.");
                     break;
             }
             
