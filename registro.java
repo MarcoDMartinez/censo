@@ -1,0 +1,81 @@
+import java.util.Scanner;
+
+public class registro {
+    
+    public static void main(String[] args) {
+        
+        final int EDADMINIMA = 1;
+        int edad;
+
+        int nino = 0;
+        int nina = 0;
+        int jovenh = 0;
+        int jovenm = 0;
+        int adultojovenh = 0;
+        int adultojovenm = 0;
+        int adultoh = 0;
+        int adultom = 0;
+        int adultomayorh = 0;
+        int adultomayorm = 0;
+
+        char sexo;
+        int hombres = 0;
+        int mujeres = 0;
+
+        char opcion = 's';
+
+        Scanner scanner = new Scanner(System.in);
+
+        while (opcion !='n') {
+
+            System.out.println("--- CENSO DE PERSONAS EN EL PARQUE ---");
+            System.out.println(" ");
+            System.out.println("Escriba 's' para registrar a alguien nuevo.");
+            System.out.println("Escriba 'n' para salir del programa");
+            opcion = scanner.next().charAt(0);
+
+            switch (opcion) {
+                case 's':
+
+                System.out.println("Ingrese la edad de la persona: ");
+                edad = scanner.nextInt();
+
+                System.out.println("Ingrese el género utilizando la siguiente forma: ");
+                System.out.println("H = Hombre");
+                System.out.println("M = Mujer");
+                sexo = scanner.next().charAt(0);
+
+                if (sexo == 'h' || sexo == 'm'){
+
+                    if (edad > EDADMINIMA && edad <= 15) {
+
+                        if (sexo == 'h'){
+
+                            System.out.println("Eres un niño.");
+                            nino++;
+
+                        } else {
+
+                            System.out.println("Eres uan niña.");
+                            nina++;
+                            
+                        }
+                        
+                    }
+
+                }
+                    
+                    break;
+
+                case 'n':
+                
+                    break;
+
+                default:
+                    break;
+            }
+            
+        }
+
+    }
+}
