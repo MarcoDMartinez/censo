@@ -145,7 +145,24 @@ public class registro {
 
                 case 'n':
 
-                System.out.println("Reporte Final:  ");
+                System.out.println("---- Reporte Final ---- ");
+                System.out.println(" ");
+                System.out.println("Niños: "+ nino);
+                System.out.println("Niñas: "+ nina);
+                System.out.println(" ");
+                System.out.println("Joven Hombre: "+ jovenh);
+                System.out.println("Joven Mujer: "+ jovenm);
+                System.out.println(" ");
+                System.out.println("Adulto Joven Hombre: "+ adultojovenh);
+                System.out.println("Adulto Joven Mujer: "+ adultojovenm);
+                System.out.println(" ");
+                System.out.println("Adulto Hombre: "+ adultoh);
+                System.out.println("Adulto Mujer: "+ adultom);
+                System.out.println("Persona de la tercera edad Hombre: "+ adultomayorh);
+                System.out.println("Persona de la tercera edad Mujer: "+ adultomayorm);
+                System.out.println(" ");
+                System.out.println("Hombres totales: "+ hombres);
+                System.out.println("Mujeres totales: "+ mujeres);
                 
                     break;
 
