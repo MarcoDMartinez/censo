@@ -43,6 +43,7 @@ public class registro {
                 System.out.println("Ingrese el género utilizando la siguiente forma: ");
                 System.out.println("H = Hombre");
                 System.out.println("M = Mujer");
+                System.out.println(" ");
                 sexo = scanner.next().charAt(0);
 
                 switch (sexo) {
