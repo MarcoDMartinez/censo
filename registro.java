@@ -51,14 +51,39 @@ public class registro {
                     if (edad > EDADMINIMA && edad <= 15){
 
                         System.out.println("Eres un niño");
+                        nino++;
 
                     } else {
                         if (edad > EDADMINIMA && edad <= 21) {
 
                             System.out.println("Eres un joven Hombre.");
+                            jovenh++;
                             
+                        } else {
+                            if (edad > EDADMINIMA && edad <= 30){
+
+                                System.out.println("Eres un adulto joven Hombre.");
+                                adultojovenh++;
+
+                            } else {
+                                if (edad > EDADMINIMA && edad <=60) {
+                                    
+                                    System.out.println("Eres un adulto Hombre.");
+                                    adultoh++;
+                                    
+                                } else {
+                                    if (edad > EDADMINIMA && edad > 60){
+
+                                        System.out.println("Eres una persona de la tercera edad Hombre.");
+                                        adultomayorh++;
+
+                                    }
+                                }
+                            }
                         }
                     }
+
+                    hombres++;
                         
                         break;
 
