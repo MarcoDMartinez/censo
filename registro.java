@@ -77,6 +77,10 @@ public class registro {
                                         System.out.println("Eres una persona de la tercera edad Hombre.");
                                         adultomayorh++;
 
+                                    } else {
+
+                                        System.out.println("Edad Invalida.");
+
                                     }
                                 }
                             }
@@ -88,6 +92,47 @@ public class registro {
                         break;
 
                     case 'M':
+
+                    if (edad > EDADMINIMA && edad <= 15) {
+
+                        System.out.println("Eres una niña");
+                        nina++;
+                        
+                    } else {
+                        if (edad > EDADMINIMA && edad <= 21) {
+
+                            System.out.println("Eres una joven Mujer.");
+                            jovenm++;
+                            
+                        } else {
+                            if (edad > EDADMINIMA && edad <= 30) {
+                                
+                                System.out.println("Eres una adulta joven Mujer.");
+                                adultojovenm++;
+
+                            } else {
+                                if (edad > EDADMINIMA && edad <=60) {
+
+                                    System.out.println("Eres una adulta Mujer.");
+                                    adultom++;
+                                    
+                                } else {
+
+                                    if (edad > EDADMINIMA && edad > 60) {
+
+                                        System.out.println("Eres una persona de la tercera edad Mujer.");
+                                        adultomayorm++;
+                                        
+                                    } else {
+
+                                        System.out.println("Edad invalida.");
+                                    }
+                                }
+                            }
+                        }
+                    }
+
+                    mujeres++;
                 
                     default:
 
